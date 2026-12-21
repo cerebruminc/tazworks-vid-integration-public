@@ -9,7 +9,7 @@
     "dev:https": "NODE_TLS_REJECT_UNAUTHORIZED=0 concurrently \"next dev\" \"local-ssl-proxy --key $CEREBRUM_SSL_KEY --cert $CEREBRUM_SSL_CERT --source 5002 --target 3000\"",
     "dev": "next dev",
     "format": "biome format --write .",
-    "go": "npm install && npm run dev:https",
+    "go": "npm install --no-audit && npm run dev:https",
     "lint": "biome lint .",
     "start": "next start",
     "tsc": "tsc -p ./tsconfig.json"
