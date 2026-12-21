@@ -8,7 +8,7 @@ WORKDIR /app
 
 # Install dependencies
 COPY package.json package-lock* ./
-RUN npm ci
+RUN npm ci --no-audit
 
 # Rebuild the source code only when needed
 FROM base AS builder
